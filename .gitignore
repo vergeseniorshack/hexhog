@@ -1,0 +1,63 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+**/.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+.kiro
+
+# --- security hardening (added after 2026-05 supply-chain incident) ---
+# Never commit wallet keys or account files
+smart-contracts/accounts.json
+**/accounts.json
+*.keystore
+*_keystore.json
+# Large binaries do not belong in git
+starkli.zip
+
+# Code withheld from the product but kept locally (legacy Starknet stack, DeFi panels)
+.withheld/
+
+# verification builds run alongside the dev server
+/.next-verify/
+
+# Playwright browser test output
+/test-results/
+/playwright-report/
+/blob-report/
+
+# Templates contain no secrets and should be committed
+!**/.env.example
+
+# Personal editor and agent settings
+.vscode/
+.claude/
+.kiro/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
