@@ -22,7 +22,7 @@ axum = "0.8"
 base64 = "0.22"
 chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
 ed25519-dalek = { version = "2", features = ["zeroize"] }
-elliptic-curve = "0.13"
+elliptic-curve = "0.14"
 futures-core = "0.3"
 futures-util = "0.3"
 tokio-util = { version = "0.7", features = ["rt"] }
